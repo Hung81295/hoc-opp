@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>học về opp</title>
+</head>
+<body>
+<script>
+  class oto{
+    ten;
+    mau;// thuộc tính
+    constructor(nhapTen, nhapMau) {
+      this.ten=nhapTen;
+      this.mau=nhapMau;// đại diện cho đối tượng được tạo ra
+    }
+    start(){
+      console.log("Bắt đầu xây dựng "+this.ten);//this sẽ đại diện cho đối tượng đang sử dụng hàm
+    }
+  }
+  // là 1 objech là đối tượng cụ thể từ 1 class
+  let oto1=new oto("audi","trắng");
+  let oto2=new oto("vifast","đen");
+  console.log(oto1);
+  oto2.ten="vinfast 9"
+
+  //dđây là cách để lấy ra 1 thuộc tính
+  console.log(oto2.ten);
+  oto2.start(); // đây là cách gọi phương thức
+  /*let oto3={// đây là cách lập objech khác thay vì class 1 cách nhanh tróng nhưng class là 1 khuân mẫu để khởi tạo nên là nên khởi tạo bằng class
+    ten:"bmw",
+    mau:"vàng",
+    start:function (){
+      console.log("bắt đầu xây dựng car");
+    }
+  }
+  console.log(oto3.ten)
+  oto3.start();*/
+</script>
+</body>
+</html>
